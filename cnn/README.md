@@ -29,4 +29,4 @@ make
 
 ## Status
 
-Work in progress. All the layers and their gradients are written. The training loop in `main` is currently commented out while I check the backward pass, and the input is a small generated test image. The next step is to train on images decoded with my [PNG decoder](../png-decoder).
+The core maths is complete: every layer and its gradient, including the convolution weight and input gradients, is written by hand. The next step is a full training run on real images decoded with my [PNG decoder](../png-decoder); for now `main` runs on a small generated test image, with the training loop switched off while I finish checking the backward pass.
