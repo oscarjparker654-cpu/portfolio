@@ -24,3 +24,8 @@ Held-out loss, plain MoE vs. MoE + WVs (same weights, same data, same order):
 ## Setup
 
 Width 384, 9 layers, context 512, RoPE, QK-norm, top-2 MoE, AdamW, 135k steps (1.1B characters), bf16. Over 30 training runs on NVIDIA A100 GPUs on a university SLURM cluster.
+
+## Who did what
+
+- **Mine:** the WV idea, the first PyTorch implementation, and the first experiments with WVs on my own RTX 3070.
+- **Done with an AI coding assistant (Claude):** the SLURM job scripts for the university cluster, and optimising my PyTorch training code so it ran efficiently for the larger A100 runs.
